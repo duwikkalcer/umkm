@@ -1,5 +1,5 @@
-#ifndef WARUNG_H
-#define WARUNG_H
+#ifndef UMKM_H
+#define UMKM_H
 
 // ===== ORANG 1 (APIM): struktur data & konstanta =====
 #define MAX_BARANG 100
